@@ -2015,19 +2015,20 @@ POSTS = [
         ("Sapanca Gölü'nde hangi balıklar var?","Gölde 11 familyadan 40 balık türü kaydedilmiştir. Göl ayrıca pasbaş patka ve dikkuyruk gibi koruma statüsündeki su kuşlarına da ev sahipliği yapar.")],
 },
 {
- "slug":"sapanca-yilbasi-tatili","cat":"Mevsimler","img":"lobi","date":"2026-11-16",
+ "slug":"sapanca-yilbasi-tatili","cat":"Mevsimler","img":"lobi","date":"2026-11-16","mod":"2026-12-08",
  "title":"Sapanca'da Yılbaşı: 2027'ye Göl Kıyısında Girmek İçin Plan Rehberi",
  "seo_title":"Sapanca'da Yılbaşı 2027: Konaklama ve Plan Rehberi",
  "img_alt":"DİDİ Otel Sapanca lobisi, büyük cam kapılar, kitaplık ve oturma alanı",
  "desc":"Sapanca'da yılbaşı 2027: 31 Aralık perşembe, uzun hafta sonu fırsatı. Aralık hava durumu, Kartepe, teleferik, trafik ipuçları ve oda seçimi.",
- "related":["sapancada-kisin-gezilecek-yerler","kartepe-kayak-merkezi-rehberi","sapancada-romantik-hafta-sonu"],
+ "related":["didi-otel-yilbasi-kampanyasi-2027","sapanca-yilbasi-otelleri-2027-karsilastirma","mare-gastro-yilbasi-menusu-2027"],
  "lead":"Sapanca'da yılbaşı tatili için 2026–2027 takvimi oldukça elverişli: <strong>31 Aralık 2026 perşembe</strong>, <strong>1 Ocak 2027 ise cuma</strong> günüdür; yani perşembe-pazar arası üç gecelik bir uzun hafta sonu yapmak mümkün. Aralıkta Sapanca'da gündüz ortalama en yüksek sıcaklık 12 °C civarında, ay boyunca yaklaşık 16 gün yağışlıdır; karlı bir yılbaşı isteyenler için Kartepe 25–30 dakika uzaklıktadır. En kritik iki konu ise erken rezervasyon ve 31 Aralık öğleden sonraki otoyol trafiğidir. Aşağıda yılbaşını Sapanca'da geçirmek için adım adım bir plan bulacaksınız.",
  "body":"""
 <div class="tldr"><b>Özet</b><ul>
 <li><strong>Takvim:</strong> 31 Aralık perşembe → 1 Ocak cuma; perşembe–pazar 3 gece mümkün.</li>
 <li><strong>Hava:</strong> Aralık ort. 5–12 °C, ~16 yağışlı gün; kar için Kartepe.</li>
 <li><strong>Işık:</strong> 31 Aralık'ta gün batımı ~17:41, 1 Ocak'ta gün doğumu ~08:23.</li>
-<li><strong>Rezervasyon:</strong> Yılbaşı dönemi koşullarını (minimum gece vb.) önceden sorun; erken davranın.</li>
+<li><strong>Kampanya:</strong> DİDİ Otel'de 31 Aralık–2 Ocak geceleri 2 gece fiyatına 3 gece; 2 misafir, kahvaltı dahil 20.000 TL'den. <a href="/blog/didi-otel-yilbasi-kampanyasi-2027/">Ayrıntılar</a>.</li>
+<li><strong>Yılbaşı sofrası:</strong> Mare Gastro'da sınırsız rakı ve şaraplı <a href="/blog/mare-gastro-yilbasi-menusu-2027/">yılbaşı menüsü</a>.</li>
 </ul></div>
 <h2>Yılbaşı 2027 hangi güne denk geliyor?</h2>
 <p>31 Aralık 2026 perşembe, 1 Ocak 2027 cuma günüdür. Cuma resmi tatil olduğu için çalışanların çoğu perşembe akşamından pazar akşamına kadar dört günlük bir pencere yakalar. Bu da Sapanca için ideal bir senaryo: perşembe öğleden sonra yola çıkıp yılbaşı gecesini otelde geçirebilir, cuma ve cumartesiyi göl, dağ ve termal arasında bölüştürüp pazar günü trafiğe kalmadan dönebilirsiniz.</p>
@@ -2063,7 +2064,7 @@ POSTS = [
 <li><strong>Dönüşü pazar sabahına alın:</strong> Pazar öğleden sonra dönüş trafiği yoğunlaşır.</li>
 </ul>
 <h2>Yılbaşı gecesi akşam yemeği</h2>
-<p>Yılbaşı gecesini dışarı çıkmadan geçirmek isteyen misafirlerimiz için otel bahçesinde <a href="/#mare">Mare Gastro</a> bulunuyor. Yılbaşı gecesine özel bir menü ya da program olup olmayacağını ve rezervasyon koşullarını <a href="https://maregastro.com" target="_blank" rel="noopener">Mare Gastro</a>'dan ya da konaklama rezervasyonunuz sırasında bizden öğrenebilirsiniz. Özel bir kutlama planlıyorsanız rezervasyonda belirtmeniz halinde pasta, mum ışığı ve masa süslemesi hazırlanabilir.</p>
+<p>Yılbaşı gecesini dışarı çıkmadan geçirmek isteyen misafirlerimiz için otel bahçesinde <a href="/#mare">Mare Gastro</a> bulunuyor. Mare Gastro 31 Aralık için dört aşamalı bir menü açıkladı: altı meze, üç ara sıcak, yavaş pişmiş kuzu tandır ve kabak tatlısı; Tekirdağ Altın Serisi rakı ile kırmızı ve beyaz şarap sınırsız. Menü kişi başı 7.500 TL'dir ve masa sayısı sınırlıdır; rezervasyon için 0532 354 08 88. Menünün tamamı <a href="/blog/mare-gastro-yilbasi-menusu-2027/">Mare Gastro yılbaşı menüsü</a> yazısında, diğer seçenekler <a href="/blog/sapanca-yilbasi-mekanlari-2027/">Sapanca yılbaşı mekanları</a> rehberinde. Özel bir kutlama planlıyorsanız rezervasyonda belirtmeniz halinde pasta, mum ışığı ve masa süslemesi hazırlanabilir.</p>
 <h2>Yılbaşı için hangi oda?</h2>
 <table><thead><tr><th>Kim geliyor?</th><th>Önerilen oda</th><th>Neden</th></tr></thead><tbody>
 <tr><td>Çift</td><td><a href="/odalar/king-suit/">King Suit</a> ya da <a href="/odalar/junior-suit/">Junior Suit</a></td><td>Geniş, sakin; uzun bir kış gecesi için konforlu</td></tr>
@@ -2072,6 +2073,16 @@ POSTS = [
 <tr><td>3 arkadaş</td><td><a href="/odalar/triple/">Triple Oda</a> (3 kişi)</td><td>Üç kişilik oda tipi</td></tr>
 <tr><td>Çift, pratik konaklama</td><td><a href="/odalar/superior/">Superior</a></td><td>Konforlu ve pratik</td></tr>
 </tbody></table>
+<p>Yılbaşı kampanyasında üç gece (31 Aralık, 1 ve 2 Ocak) iki misafir için Superior 20.000 TL, şömineli Junior Suit 25.000 TL, şömineli ve jakuzili King Suit 35.000 TL'dir; kahvaltı dahil. Ayrıntılar <a href="/blog/didi-otel-yilbasi-kampanyasi-2027/">kampanya yazısında</a>, şömineli odalar <a href="/blog/sapanca-somineli-jakuzili-oda-yilbasi/">bu rehberde</a>.</p>
+<h2>Yılbaşı rehberlerimiz</h2>
+<ul>
+<li><a href="/blog/sapanca-yilbasi-otelleri-2027-karsilastirma/">Sapanca yılbaşı otelleri 2027: fiyat ve program karşılaştırması</a></li>
+<li><a href="/blog/sapanca-yilbasi-3-gunluk-program/">31 Aralık – 3 Ocak için saat saat program</a></li>
+<li><a href="/blog/sevgiliyle-sapanca-yilbasi/">Sevgiliyle Sapanca'da yılbaşı</a></li>
+<li><a href="/blog/sakin-yilbasi-sapanca-butik-otel/">Kalabalıktan uzak sakin bir yılbaşı</a></li>
+<li><a href="/blog/istanbula-yakin-yilbasi-tatili-2027/">İstanbul'a yakın yılbaşı tatili karşılaştırması</a></li>
+<li><a href="/blog/sapancada-yilbasinda-kar-yagar-mi/">Sapanca'da yılbaşında kar yağar mı?</a></li>
+</ul>
 <h2>Çocuklarla yılbaşı</h2>
 <p>Çocuklu aileler için yılbaşını Sapanca'da geçirmenin en büyük avantajı gündüz programının zenginliğidir: Kartepe'de kızak, Ormanya'da Hobbit evleri, teleferik ve göl kıyısında yürüyüş. Akşam planında ise bir noktaya dikkat edin: otel bahçesindeki Mare Gastro'ya <strong>saat 15:00'ten sonra çocuk kabul edilmez</strong>. Çocuklarla akşam yemeğini erken saatte ya da başka bir mekânda planlamak gerekir. Dört kişilik <a href="/odalar/aile/">Aile Odası</a>, kalabalık bir yılbaşı gecesini aynı odada geçirmek isteyen aileler için en rahat seçenektir.</p>
 <h2>Yılbaşı gecesi için zaman çizelgesi</h2>
@@ -2080,7 +2091,7 @@ POSTS = [
 <tr><td>Öğle</td><td>Yolda ya da Maşukiye'de öğle yemeği</td><td>Geç kahvaltı</td></tr>
 <tr><td>14:00</td><td>Otele giriş</td><td>Teleferik ya da Kuzuluk</td></tr>
 <tr><td>17:41</td><td>Göl kıyısında yılın son gün batımı</td><td>Sahil yürüyüşü</td></tr>
-<tr><td>Akşam</td><td>Yılbaşı yemeği (Mare Gastro 00:00'da kapanır, son sipariş 23:00)</td><td>Sakin bir akşam</td></tr>
+<tr><td>Akşam</td><td>Mare Gastro'da yılbaşı menüsü (saatleri rezervasyonda teyit edin)</td><td>Sakin bir akşam</td></tr>
 </tbody></table>
 <h2>Yılbaşı rezervasyon kontrol listesi</h2>
 <div class="spot-progress rev"><span>İlerleme</span><div class="track"><i></i></div><b>0/6</b></div>
@@ -2103,7 +2114,8 @@ POSTS = [
         ("Sapanca'da yılbaşında kar olur mu?","Göl kıyısında zaman zaman kar yağar ama garanti değildir; aralıkta ortalama en düşük sıcaklık 5,3 °C'dir. Karlı manzara için 25–30 dakika uzaklıktaki Kartepe'ye çıkmak gerekir."),
         ("Yılbaşında Sapanca'da ne yapılır?","Göl kıyısında yılın ilk gün doğumu (1 Ocak'ta ~08:23), Kartepe'de kar ve kayak, teleferikten kış manzarası, Kuzuluk'ta termal mola ve Maşukiye ya da Ormanya'da yürüyüş öne çıkar."),
         ("Yılbaşı rezervasyonu ne zaman yapılmalı?","Yılbaşı dönemi Sapanca'da en yoğun dönemlerden biridir; tarihleri netleştirir netleştirmez rezervasyon yapmanız ve minimum gece gibi dönemsel koşulları sormanız önerilir."),
-        ("Yılbaşı gecesi otelde yemek var mı?","DİDİ Otel'in bahçesinde Mare Gastro restoranı bulunur. Yılbaşı gecesine özel menü veya program olup olmadığını rezervasyon sırasında sormanız gerekir."),
+        ("Yılbaşı gecesi otelde yemek var mı?","DİDİ Otel'in bahçesindeki Mare Gastro, 31 Aralık için dört aşamalı bir yılbaşı menüsü ve sınırsız rakı ile şarap servisi sunuyor. Menü kişi başı 7.500 TL'dir, masa sayısı sınırlıdır; rezervasyon 0532 354 08 88."),
+        ("DİDİ Otel yılbaşı kampanyası nedir?","31 Aralık, 1 ve 2 Ocak geceleri için 2 gece fiyatına 3 gece: iki misafir, kahvaltı dahil Superior 20.000 TL, Junior Suit 25.000 TL, King Suit 35.000 TL."),
         ("31 Aralık'ta İstanbul'dan Sapanca'ya ne kadar sürede gidilir?","Normalde 1,5–2 saat süren yol, 31 Aralık öğleden sonra trafik nedeniyle belirgin şekilde uzayabilir. Öğleden önce çıkmak ya da Ada Ekspresi ile trenle gelmek önerilir.")],
 },
 {
@@ -2441,6 +2453,10 @@ POSTS = [
         ("Yazın çocuklarla Sapanca'da nereye gidilir?","Ormanya, teleferik, Uzunkum'da piknik ve bisiklet, Maşukiye'de dere kenarı ve otel havuzu çocuklu aileler için en uygun seçeneklerdir.")],
 },
 ]
+
+# Yılbaşı 2027 kümesi (10 yazı) ayrı dosyada: posts_yilbasi.py / posts_yilbasi2.py
+from posts_yilbasi import posts as _yilbasi_posts
+POSTS += _yilbasi_posts(fig)
 
 def slug_url(s): return f"{SITE}/blog/{s}/"
 
