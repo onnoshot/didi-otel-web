@@ -111,6 +111,9 @@ BLOG_CSS = '''<style>
 .yt-facade .play::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
 .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .art-upd{opacity:.9}
+.art-vid{max-width:360px;margin:30px auto!important}
+.art-vid video{width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;display:block;background:#0d1626;object-fit:cover}
+.art-vid figcaption{text-align:center}
 </style>'''
 
 YT_JS = '''<script>document.querySelectorAll('.yt-facade').forEach(function(b){b.addEventListener('click',function(){var id=b.dataset.id,f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.dataset.title||'YouTube video';f.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;b.innerHTML='';b.appendChild(f);},{once:true});});</script>'''
@@ -2458,6 +2461,28 @@ POSTS = [
 from posts_yilbasi import posts as _yilbasi_posts
 POSTS += _yilbasi_posts(fig)
 
+# Yılbaşı tanıtım filmi (dikey, 25 sn): yılbaşı yazılarında ikinci <h2> öncesine yerleşir.
+VID = {"src":"/assets/video/didi-mare-yilbasi-2027.mp4","poster":"/assets/video/didi-mare-yilbasi-2027-poster",
+       "name":"DİDİ Otel Sapanca ve Mare Gastro Yılbaşı 2027 Tanıtım Filmi",
+       "desc":"DİDİ Otel Sapanca'da yılbaşı konaklaması ve Mare Gastro'da yılbaşı akşam yemeğini anlatan 25 saniyelik tanıtım filmi: otel girişi, resepsiyon, oda, Mare Gastro girişi ve yılbaşı sofrası.",
+       "date":"2026-12-09","dur":"PT25S"}
+VID_HTML = (f'<figure class="art-vid"><video controls playsinline preload="none" width="1080" height="1920" '
+            f'poster="{VID["poster"]}.webp" aria-label="{html.escape(VID["name"])}">'
+            f'<source src="{VID["src"]}" type="video/mp4">'
+            f'<a href="{VID["src"]}">Videoyu indir</a></video>'
+            f'<figcaption>DİDİ Otel Sapanca ve Mare Gastro yılbaşı tanıtım filmi (25 sn, sesli). Karlı sahneler temsilidir.</figcaption></figure>')
+VID_SLUGS = {"sapanca-yilbasi-tatili"} | {x["slug"] for x in _yilbasi_posts(fig)}
+for _p in POSTS:
+    if _p["slug"] in VID_SLUGS:
+        _i = _p["body"].find("<h2", _p["body"].find("<h2")+3)
+        assert _i > 0, _p["slug"]
+        _p["body"] = _p["body"][:_i] + VID_HTML + "\n" + _p["body"][_i:]
+        _p["mod"] = max(_p.get("mod", _p["date"]), VID["date"])
+        _p["video_ld"] = {"@context":"https://schema.org","@type":"VideoObject","name":VID["name"],"description":VID["desc"],
+            "thumbnailUrl":f'{SITE}{VID["poster"]}.jpg',"uploadDate":VID["date"]+"T12:00:00+03:00","duration":VID["dur"],
+            "contentUrl":f'{SITE}{VID["src"]}',"inLanguage":"tr",
+            "publisher":{"@type":"Organization","name":"DİDİ Otel Sapanca","url":f"{SITE}/"}}
+
 def slug_url(s): return f"{SITE}/blog/{s}/"
 
 # EN çevirisi olan yazılar (blog_en/<slug>.json) için tr+en+x-default hreflang. generate-blog-en.py ile eşlenir.
@@ -2525,6 +2550,7 @@ def build_post(p, others):
       f'</div><div class="bcard-body"><div class="cat">{o["cat"]}</div><h3>{o["title"]}</h3></div></a>' for o in rel)
     schemas = [article_ld(p),crumb_ld(p),faq_ld(p)]
     if p.get("extra_ld"): schemas.append(p["extra_ld"])
+    if p.get("video_ld"): schemas.append(p["video_ld"])
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False)}</script>' for x in schemas)
     upd = f'<span class="art-upd">Güncellendi: {fmt_date(p["mod"])}</span>' if p.get("mod") and p["mod"]!=p["date"] else ""
     src_html = ('<section class="art-src"><h2>Kaynaklar</h2><ol>' + "".join(
